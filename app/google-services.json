@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732681243213",
+    "project_id": "uogappointment-32e4b",
+    "storage_bucket": "uogappointment-32e4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732681243213:android:37f13a530ec71830122a04",
+        "android_client_info": {
+          "package_name": "com.example.uogappointment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE_WFQqeHFHaVgV8UgH9eKPP5v_8p-yoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

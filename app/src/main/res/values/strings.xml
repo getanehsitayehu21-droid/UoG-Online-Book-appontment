@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">UoG Appointment</string>
+    <string name="president_office">President Office</string>
+    <string name="admin_vp">Administrative Vice President</string>
+    <string name="business_vp">Business and Development Vice President</string>
+    <string name="academic_vp">Academic Vice President</string>
+    <string name="research_vp">Research Vice President</string>
+    <string name="other_uog_office">Other UoG Offices</string>
+    <string name="all_campus">All Campuses</string>
+    <string name="university_of">University of</string>
+    <string name="gondar">Gondar</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="select_sub_office">Select Sub-Office</string>
+    <string name="next">Next</string>
+    <string name="admin_view">Admin View</string>
+</resources>

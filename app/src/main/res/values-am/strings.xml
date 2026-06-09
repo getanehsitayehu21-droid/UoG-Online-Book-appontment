@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">የጎንደር ዩኒቨርሲቲ ቀጠሮ</string>
+    <string name="president_office">የፕሬዝዳንት ቢሮ</string>
+    <string name="admin_vp">የአስተዳደር ምክትል ፕሬዝዳንት</string>
+    <string name="business_vp">የቢዝነስ እና ልማት ምክትል ፕሬዝዳንት</string>
+    <string name="academic_vp">የአካዳሚክ ምክትል ፕሬዝዳንት</string>
+    <string name="research_vp">የምርምር ምክትል ፕሬዝዳንት</string>
+    <string name="other_uog_office">ሌሎች የዩኒቨርሲቲው ቢሮዎች</string>
+    <string name="all_campus">ሁሉም ካምፓሶች</string>
+    <string name="university_of">የጎንደር</string>
+    <string name="gondar">ዩኒቨርሲቲ</string>
+    <string name="book_appointment">ቀጠሮ ይያዙ</string>
+    <string name="select_sub_office">ንዑስ-ቢሮ ይምረጡ</string>
+    <string name="next">ቀጥል</string>
+    <string name="admin_view">የአስተዳዳሪ እይታ</string>
+</resources>
